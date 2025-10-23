@@ -1,0 +1,14 @@
+e:\VScodeC#\Game21\bin\Debug\net8.0\Game21.exe
+E:\VScodeC#\Game21\bin\Debug\net8.0\Game21.deps.json
+E:\VScodeC#\Game21\bin\Debug\net8.0\Game21.runtimeconfig.json
+e:\VScodeC#\Game21\bin\Debug\net8.0\Game21.dll
+e:\VScodeC#\Game21\bin\Debug\net8.0\Game21.pdb
+e:\VScodeC#\Game21\obj\Debug\net8.0\Game21.GeneratedMSBuildEditorConfig.editorconfig
+e:\VScodeC#\Game21\obj\Debug\net8.0\Game21.AssemblyInfoInputs.cache
+e:\VScodeC#\Game21\obj\Debug\net8.0\Game21.AssemblyInfo.cs
+e:\VScodeC#\Game21\obj\Debug\net8.0\Game21.csproj.CoreCompileInputs.cache
+e:\VScodeC#\Game21\obj\Debug\net8.0\Game21.dll
+e:\VScodeC#\Game21\obj\Debug\net8.0\refint\Game21.dll
+e:\VScodeC#\Game21\obj\Debug\net8.0\Game21.pdb
+E:\VScodeC#\Game21\obj\Debug\net8.0\Game21.genruntimeconfig.cache
+E:\VScodeC#\Game21\obj\Debug\net8.0\ref\Game21.dll
